@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Skip for YouTube & YT Music",
+  "version": "1.0.0",
+  "description": "Lewati iklan YouTube dan YouTube Music secara otomatis dengan opsi waktu tunda.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://music.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Auto Skip Settings"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://music.youtube.com/*"
+      ],
+      "js": ["scripts/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

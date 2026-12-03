@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdSkipper Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="yt-panel">
+    <!-- Header ala YouTube -->
+    <header class="yt-header">
+      <div class="yt-brand">
+        <span class="yt-play-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="#FFFFFF">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+        <span class="yt-title">Auto Skip</span>
+      </div>
+      <span class="yt-status-badge" id="statusBadge">Aktif</span>
+    </header>
+
+    <div class="yt-divider"></div>
+
+    <!-- Toggle Utama (Gaya YouTube Autoplay Toggle) -->
+    <section class="yt-section">
+      <div class="yt-row">
+        <div class="yt-label-group">
+          <span class="yt-label">Lewati iklan otomatis</span>
+          <span class="yt-sublabel">YouTube & YouTube Music</span>
+        </div>
+        <label class="yt-switch" aria-label="Aktifkan Auto Skip">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="yt-slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <div class="yt-divider"></div>
+
+    <!-- Opsi Delay ala YouTube Filter Chips -->
+    <section class="yt-section" id="delaySection">
+      <div class="yt-section-header">
+        <span class="yt-label">Waktu tunda skip</span>
+        <span class="yt-hint" id="delayDescription">Langsung saat tombol muncul</span>
+      </div>
+
+      <div class="yt-chip-group" role="radiogroup" aria-label="Pilih durasi tunda">
+        <button type="button" class="yt-chip active" data-delay="0">Instan</button>
+        <button type="button" class="yt-chip" data-delay="15">15 dtk</button>
+        <button type="button" class="yt-chip" data-delay="30">30 dtk</button>
+        <button type="button" class="yt-chip" data-delay="45">45 dtk</button>
+        <button type="button" class="yt-chip" data-delay="60">60 dtk</button>
+      </div>
+    </section>
+
+    <div class="yt-divider"></div>
+
+    <!-- Footer / Info kecil ala YT -->
+    <footer class="yt-footer">
+      <span class="yt-footer-text" id="adsenseNote">Mode instan aktif.</span>
+      <span class="yt-version">v1.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
