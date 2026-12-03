@@ -1,6 +1,6 @@
 # Oun-Streit YT Smart Skipper (Prototype)
 
-Eksperimen prototype ekstensi browser (Manifest V3) untuk mengotomatisasi skip iklan di YouTube (`youtube.com`) dan YouTube Music (`music.youtube.com`) dengan antarmuka bergaya YouTube Dark Mode serta opsi jeda waktu (*delay* 0, 15, 30, 45, dan 60 detik).
+Prototype ekstensi browser berbasis Manifest V3 untuk eksperimen deteksi elemen DOM dan otomasi skip iklan pada YouTube dan YouTube Music, dilengkapi panel kontrol dark mode ringkas, pengaturan delay (0, 15, 30, 45, 60 detik), serta penyimpanan konfigurasi lokal via chrome.storage.local.
 
 > **Status: Prototype / Work in Progress**  
 > Proyek ini masih dalam tahap eksperimen. Pada pengujian di player web YouTube, klik tombol skip secara programatik lewat content script masih menghadapi kendala pada struktur DOM/event player yang berubah serta proteksi/perilaku *trusted event* pada pemutar.
